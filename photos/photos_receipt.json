@@ -1,0 +1,78 @@
+{
+ "slug": "jibarito-latin-food",
+ "biz": "Jibarito Latin Food",
+ "detail_name": "Jibarito Latin Food",
+ "matched_name": "Jibarito Latin Food",
+ "matched_addr": "6517 east Livingston av Blacklick plaza, Reynoldsburg, OH 43068",
+ "fid": "0x883863c7cc100603:0xd29f08cdd9b4ef29",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-04T22:13:05-0800",
+ "count": 8,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsOVkJzFHN28QSzQDonRAaTO4H520hFFJZrBNa9INXUXHwetHygzy0dBUid5dKKv9utCQFC5I4aesjFxb3q6ZCeAurfR_f5SPMgh44gwfxQpqyrB2JFykb5jaM77Xb9FS9KLRM=w900-h675-p-k-no",
+   "bytes": 245334,
+   "w": 900,
+   "h": 675,
+   "sha256": "7bf1964d61a88005"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLforBuJdljM8coH7OzdMkooUv5HVzNTetVd-9HSfZmwaB-OkS2vVsHDeMW_pCvZSWVeeGJ9p0KH7f2LBhGexYIU04D9_rkub6_fvDe-fzMHaDvFHnupA6-eeAKKnFx-jWcsj0T6=w900-h675-p-k-no",
+   "bytes": 143617,
+   "w": 900,
+   "h": 675,
+   "sha256": "3e914697c2bf17bb"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe--AA59ZRKCFkX7RnZivlx0H9isz1sC-m0t4diC7mW3IpmgiQeeOIv_T-Qks_GT_1VMpW1xg_Ufo2mAj54LSTOVblBvnsUc4KQkeqfTCq8Hi2p6T8rOBpEiuwfxgXsf7OO9qsRuh9Ccnw=w900-h675-p-k-no",
+   "bytes": 250337,
+   "w": 900,
+   "h": 675,
+   "sha256": "76bef8a62f8f4070"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4FQ5lZgHIPb02pCUBmPYEYeXnIZlLcGMUVbgqL7cftLbg9lpy22uJzqxJBoBsGRfmzyT83Wf6mJvMYfeZB8JeR5erzo8qhW1pS3lhTdCpMA0bg2ir_a5fgxAcvDMF9YCzrU3FznuqWxQ=w900-h675-p-k-no",
+   "bytes": 82120,
+   "w": 900,
+   "h": 675,
+   "sha256": "7a84aa0fe31cea2c"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe86Dy82yh-y2-04nDzLayHUltU8o55qPyuW4r1jXUEYSFL5dDFi_5vGeRW2NcrZjyTcLaduwohCubaFnJWmmvYYQgjCXzpKihLmOvY6urB_25ExKF-tQuCD4eUPIfvOsj0a1KsBEed4HWK=w900-h675-p-k-no",
+   "bytes": 199743,
+   "w": 900,
+   "h": 675,
+   "sha256": "f6b4921c5db920d6"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeppLbEt5NSlsIJcFHbYnF5K8QHLLPbHuY_q2jxQ2ZLt1_LVevN7_Xkk6roG31s6P5cI1Ugb6B87NJ1qZyanhFv0cCFfEWlYSumksfM0NN71qjTo2-KkumOE9kfYb2Knmdv4nyS=w900-h675-p-k-no",
+   "bytes": 83846,
+   "w": 900,
+   "h": 675,
+   "sha256": "bed56a502174e509"
+  },
+  {
+   "file": "photo-7.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs0TP3JhJwtXayEC-usN3_ctlcmUlAtEYWG0SKpcPiXUMo9ZMchbkKqy1rIg1jY6NbE3v9m8VhVUNh-__8FE8idvga_bPZ6V3vULYj_T79pzxG4TO4zsF1632tffyYQZmK5bYFeXEFk98W=w900-h675-p-k-no",
+   "bytes": 208198,
+   "w": 900,
+   "h": 675,
+   "sha256": "43348ffcdbd8b7f0"
+  },
+  {
+   "file": "photo-8.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHr7lgZdYTFffD7ucjiN5DpR8W6S0N7ogN5-XtcpjdiQoJrtY7V7K0NQH_nEuAEFhUUIGcnze1w7a0rFm90sj2Tid0BL9HUwZkUn3cxzcNsJ00-vniqaE4ZdaQKM10EFdYqdIh=w900-h675-p-k-no",
+   "bytes": 64181,
+   "w": 900,
+   "h": 675,
+   "sha256": "d0e8b82091f289d4"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

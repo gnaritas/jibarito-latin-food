@@ -77,7 +77,8 @@ const server = http.createServer((req, res) => {
     if (p === '/sitemap.xml') return serve(res, 'sitemap.xml');
     if (p === '/thanks') return serve(res, 'thanks.html');
     const rel = p.replace(/^\/+/, '') || 'index.html';
-    return serve(res, rel);
+    const file = /\.[a-z0-9]+$/i.test(rel) ? rel : rel + '.html';
+    return serve(res, file);
   }
   if (req.method === 'POST' && p === '/contact') {
     return readBody(req, body => {
