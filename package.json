@@ -1,0 +1,12 @@
+{
+  "name": "jibarito-latin-food",
+  "version": "1.0.0",
+  "description": "Jibarito Latin Food demo site — template v2",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

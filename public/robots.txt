@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://jibarito-latin-food-demo.up.railway.app/sitemap.xml
