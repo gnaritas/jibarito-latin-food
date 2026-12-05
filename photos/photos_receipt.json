@@ -15,7 +15,8 @@
    "bytes": 245334,
    "w": 900,
    "h": 675,
-   "sha256": "7bf1964d61a88005"
+   "sha256": "7bf1964d61a88005",
+   "alt": "The Jibarito Latin Food truck with Puerto Rican and U.S. flags and its menu panel"
   },
   {
    "file": "photo-2.jpg",
@@ -23,39 +24,8 @@
    "bytes": 143617,
    "w": 900,
    "h": 675,
-   "sha256": "3e914697c2bf17bb"
-  },
-  {
-   "file": "photo-3.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe--AA59ZRKCFkX7RnZivlx0H9isz1sC-m0t4diC7mW3IpmgiQeeOIv_T-Qks_GT_1VMpW1xg_Ufo2mAj54LSTOVblBvnsUc4KQkeqfTCq8Hi2p6T8rOBpEiuwfxgXsf7OO9qsRuh9Ccnw=w900-h675-p-k-no",
-   "bytes": 250337,
-   "w": 900,
-   "h": 675,
-   "sha256": "76bef8a62f8f4070"
-  },
-  {
-   "file": "photo-4.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4FQ5lZgHIPb02pCUBmPYEYeXnIZlLcGMUVbgqL7cftLbg9lpy22uJzqxJBoBsGRfmzyT83Wf6mJvMYfeZB8JeR5erzo8qhW1pS3lhTdCpMA0bg2ir_a5fgxAcvDMF9YCzrU3FznuqWxQ=w900-h675-p-k-no",
-   "bytes": 82120,
-   "w": 900,
-   "h": 675,
-   "sha256": "7a84aa0fe31cea2c"
-  },
-  {
-   "file": "photo-5.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe86Dy82yh-y2-04nDzLayHUltU8o55qPyuW4r1jXUEYSFL5dDFi_5vGeRW2NcrZjyTcLaduwohCubaFnJWmmvYYQgjCXzpKihLmOvY6urB_25ExKF-tQuCD4eUPIfvOsj0a1KsBEed4HWK=w900-h675-p-k-no",
-   "bytes": 199743,
-   "w": 900,
-   "h": 675,
-   "sha256": "f6b4921c5db920d6"
-  },
-  {
-   "file": "photo-6.jpg",
-   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeppLbEt5NSlsIJcFHbYnF5K8QHLLPbHuY_q2jxQ2ZLt1_LVevN7_Xkk6roG31s6P5cI1Ugb6B87NJ1qZyanhFv0cCFfEWlYSumksfM0NN71qjTo2-KkumOE9kfYb2Knmdv4nyS=w900-h675-p-k-no",
-   "bytes": 83846,
-   "w": 900,
-   "h": 675,
-   "sha256": "bed56a502174e509"
+   "sha256": "3e914697c2bf17bb",
+   "alt": "Takeout plate of yellow rice, grilled chicken and salad from Jibarito Latin Food"
   },
   {
    "file": "photo-7.jpg",
@@ -63,7 +33,8 @@
    "bytes": 208198,
    "w": 900,
    "h": 675,
-   "sha256": "43348ffcdbd8b7f0"
+   "sha256": "43348ffcdbd8b7f0",
+   "alt": "Fried empanadas with morcilla and three dipping sauces in a takeout container"
   },
   {
    "file": "photo-8.jpg",
@@ -71,8 +42,46 @@
    "bytes": 64181,
    "w": 900,
    "h": 675,
-   "sha256": "d0e8b82091f289d4"
+   "sha256": "d0e8b82091f289d4",
+   "alt": "Tray of empanadas warming under heat lamps inside the Jibarito Latin Food truck"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe--AA59ZRKCFkX7RnZivlx0H9isz1sC-m0t4diC7mW3IpmgiQeeOIv_T-Qks_GT_1VMpW1xg_Ufo2mAj54LSTOVblBvnsUc4KQkeqfTCq8Hi2p6T8rOBpEiuwfxgXsf7OO9qsRuh9Ccnw=w900-h675-p-k-no",
+   "bytes": 250337,
+   "w": 900,
+   "h": 675,
+   "sha256": "76bef8a62f8f4070",
+   "alt": "Morcilla and golden fried pieces in a takeout container"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4FQ5lZgHIPb02pCUBmPYEYeXnIZlLcGMUVbgqL7cftLbg9lpy22uJzqxJBoBsGRfmzyT83Wf6mJvMYfeZB8JeR5erzo8qhW1pS3lhTdCpMA0bg2ir_a5fgxAcvDMF9YCzrU3FznuqWxQ=w900-h675-p-k-no",
+   "bytes": 82120,
+   "w": 900,
+   "h": 675,
+   "sha256": "7a84aa0fe31cea2c",
+   "alt": "The Jibarito Latin Food truck parked under a dramatic sky, flags out"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe86Dy82yh-y2-04nDzLayHUltU8o55qPyuW4r1jXUEYSFL5dDFi_5vGeRW2NcrZjyTcLaduwohCubaFnJWmmvYYQgjCXzpKihLmOvY6urB_25ExKF-tQuCD4eUPIfvOsj0a1KsBEed4HWK=w900-h675-p-k-no",
+   "bytes": 199743,
+   "w": 900,
+   "h": 675,
+   "sha256": "f6b4921c5db920d6",
+   "alt": "Full plate with rice, pulled meat, morcilla, salad and lime"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeppLbEt5NSlsIJcFHbYnF5K8QHLLPbHuY_q2jxQ2ZLt1_LVevN7_Xkk6roG31s6P5cI1Ugb6B87NJ1qZyanhFv0cCFfEWlYSumksfM0NN71qjTo2-KkumOE9kfYb2Knmdv4nyS=w900-h675-p-k-no",
+   "bytes": 83846,
+   "w": 900,
+   "h": 675,
+   "sha256": "bed56a502174e509",
+   "alt": "Rice, shredded beef and a cup of broth in a takeout container"
   }
  ],
- "photos_available_on_listing": 10
+ "photos_available_on_listing": 10,
+ "vision_check": "2026-12-04 contact-sheet: all 8 shop-own; signage reads JIBARITO LATIN FOOD on truck shots; no foreign-business signage; recommended set = 1,2,7,8"
 }
